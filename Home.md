@@ -1,1 +1,3 @@
 Vis5d+ is a volumetric visualization program for scientific data in 3+ dimensions, with many advanced features such as OpenGL for smooth interactive rendering, Tcl scripting, map projections for geographic data, and animation.
+
+I enhanced vis5d+ from that source forge repo to deal with not only memory issues but also dealt with installation issues. See the jonconfigure.sh . You might be able to just run it, but look at it to be sure and run things step-by-step. This handles all the odd compiler issues. You may need some ubuntu packages. This all works on the latest ubuntu.
